@@ -1,3 +1,9 @@
+from agents.ai_risk_agent import (
+    AIRiskAgent
+)
+
+
+
 from agents.extraction_agent import (
     ExtractionAgent
 )
@@ -75,11 +81,26 @@ scored = (
         all_exceptions
     )
 )
+ai = AIRiskAgent()
 
+final_results = []
+
+for e in scored:
+
+    evaluated = (
+        ai.evaluate(
+            e
+        )
+    )
+
+    final_results.append(
+        evaluated
+    )
+    
 ReportAgent().generate(
-    scored
+    final_results
 )
 
 print(
-    scored
+    final_results
 )

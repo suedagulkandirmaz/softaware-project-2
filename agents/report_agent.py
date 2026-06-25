@@ -32,10 +32,26 @@ class ReportAgent:
                 f"Risk: {e['risk']}\n"
             )
 
+            # NEW AI SECTION
+            if "ai_risk" in e:
+
+                report.append(
+                    f"AI Risk: {e['ai_risk']}\n"
+                )
+
+                report.append(
+                    f"AI Reason: {e['ai_reason']}\n"
+                )
+
+                report.append(
+                    f"False Alarm: {e['false_alarm']}\n"
+                )
+
             if (
                 "expected"
                 in e
             ):
+
                 report.append(
                     f"Expected: {e['expected']}\n"
                 )
@@ -44,6 +60,7 @@ class ReportAgent:
                 "actual"
                 in e
             ):
+
                 report.append(
                     f"Actual: {e['actual']}\n"
                 )
@@ -52,13 +69,15 @@ class ReportAgent:
                 "\n---\n"
             )
 
-            with open(
-            "reports/Audit_Exception_Report.md",
-             "w",
-                encoding="utf-8"
-            ) as f:
 
-             f.write(
+        # SAVE AFTER LOOP
+        with open(
+            "reports/Audit_Exception_Report.md",
+            "w",
+            encoding="utf-8"
+        ) as f:
+
+            f.write(
                 "\n".join(
                     report
                 )
