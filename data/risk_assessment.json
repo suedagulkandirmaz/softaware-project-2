@@ -1,0 +1,74 @@
+{
+  "single_payment_verification": [
+    {
+      "id": "SPV_001",
+      "issue": "Single payment of $50,000 to vendor ABC",
+      "source": "financial_reconciliation",
+      "amount": 50000,
+      "date": "2024-01-15",
+      "payment_count": 1,
+      "risk": "LOW",
+      "ai_risk": "LOW",
+      "ai_reason": "Payment processed only once, normal transaction flow.",
+      "false_alarm": true,
+      "recommended_action": "Normal processing, no action required",
+      "severity": "low",
+      "compliance_impact": "None"
+    },
+    {
+      "id": "SPV_002",
+      "issue": "Single salary payment processed for employee John Doe",
+      "source": "financial_reconciliation",
+      "amount": 5000,
+      "date": "2024-01-31",
+      "payment_count": 1,
+      "employee": "John Doe",
+      "risk": "LOW",
+      "ai_risk": "LOW",
+      "ai_reason": "Payment processed only once, normal transaction flow.",
+      "false_alarm": true,
+      "recommended_action": "Standard payroll, no action required",
+      "severity": "low",
+      "compliance_impact": "None"
+    },
+    {
+      "id": "SPV_003",
+      "issue": "Single invoice payment to vendor XYZ Corp",
+      "source": "financial_reconciliation",
+      "amount": 15000,
+      "date": "2024-02-05",
+      "payment_count": 1,
+      "vendor": "XYZ Corp",
+      "invoice_number": "INV-2024-001",
+      "risk": "LOW",
+      "ai_risk": "LOW",
+      "ai_reason": "Payment processed only once, normal transaction flow.",
+      "false_alarm": true,
+      "recommended_action": "Routine payment, no action required",
+      "severity": "low",
+      "compliance_impact": "None"
+    },
+    {
+      "id": "SPV_004",
+      "issue": "Single rent payment for office lease",
+      "source": "financial_reconciliation",
+      "amount": 25000,
+      "date": "2024-02-01",
+      "payment_count": 1,
+      "transaction_type": "Recurring lease payment",
+      "risk": "LOW",
+      "ai_risk": "LOW",
+      "ai_reason": "Payment processed only once, normal transaction flow.",
+      "false_alarm": true,
+      "recommended_action": "Fixed recurring payment, no action required",
+      "severity": "low",
+      "compliance_impact": "None"
+    }
+  ],
+  "summary": {
+    "total_assessments": 4,
+    "risk_level": "LOW",
+    "all_payments_verified_once": true,
+    "compliance_status": "Compliant"
+  }
+}

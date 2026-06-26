@@ -1,0 +1,22 @@
+[
+ {
+   "Transaction_ID":"TX001",
+   "Date":"2026-06-01",
+   "Vendor":"ABC Ltd",
+   "Amount":1000
+ },
+
+ {
+   "Transaction_ID":"TX002",
+   "Date":"2026-06-02",
+   "Vendor":"XYZ Corp",
+   "Amount":2000
+ },
+
+ {
+   "Transaction_ID":"TX003",
+   "Date":"2026-06-03",
+   "Vendor":"Delta Inc",
+   "Amount":1500
+ }
+]

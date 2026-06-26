@@ -1,0 +1,67 @@
+[
+  {
+    "pattern": "10 payments at 2pm",
+    "decision": "LOW",
+    "reason": "Payroll processing often occurs in batches."
+  },
+  {
+    "pattern": "missing invoice",
+    "decision": "HIGH",
+    "reason": "Unsupported payments increase audit risk."
+  },
+  {
+    "pattern": "inventory mismatch",
+    "decision": "MEDIUM",
+    "reason": "Often operational timing differences."
+  },
+  {
+    "pattern": "ERP != Invoice",
+    "decision": "LOW",
+    "reason": "Known rounding adjustments during reconciliation."
+  },
+  {
+    "pattern": "duplicate payment",
+    "decision": "LOW",
+    "reason": "Approved payroll batch."
+  },
+  {
+    "pattern": "unauthorized transaction",
+    "decision": "HIGH",
+    "reason": "Transactions without proper approval authority present significant compliance risk."
+  },
+  {
+    "pattern": "weekend payment",
+    "decision": "MEDIUM",
+    "reason": "Non-standard processing times require verification."
+  },
+  {
+    "pattern": "round number",
+    "decision": "LOW",
+    "reason": "Common for regular fixed payments (salaries, rent)."
+  },
+  {
+    "pattern": "large amount",
+    "decision": "MEDIUM",
+    "reason": "Requires verification against approved purchase orders."
+  },
+  {
+    "pattern": "vendor mismatch",
+    "decision": "HIGH",
+    "reason": "Payment to unexpected vendor increases fraud risk."
+  },
+  {
+    "pattern": "negative inventory",
+    "decision": "HIGH",
+    "reason": "System showing negative stock is a critical inventory control failure."
+  },
+  {
+    "pattern": "physical count discrepancy",
+    "decision": "MEDIUM",
+    "reason": "Shrinkage or counting errors require investigation."
+  },
+  {
+    "pattern": "same day deposit and withdrawal",
+    "decision": "MEDIUM",
+    "reason": "Potential cash flow management or structuring activity."
+  }
+]
